@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
-import 'lab5/task_02.dart';
+import 'lab6/task_02.dart';
 
 void main() {
-  runApp(const Task02());
+  runApp(const MaterialApp(
+    debugShowCheckedModeBanner: false,
+    home: Task02(),
+  ));
 }
