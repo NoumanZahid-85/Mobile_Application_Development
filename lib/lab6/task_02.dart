@@ -9,38 +9,15 @@ class Task02 extends StatefulWidget {
 }
 
 class _Task02State extends State<Task02> {
-  late AudioPlayer player;
-
   static const List<Color> _keyColors = <Color>[
     Colors.red,
     Colors.orange,
     Colors.yellow,
   ];
 
-  @override
-  void initState() {
-    super.initState();
-    player = AudioPlayer();
-    player.setReleaseMode(ReleaseMode.stop);
-  }
-
-  @override
-  void dispose() {
-    player.dispose();
-    super.dispose();
-  }
-
   Future<void> _playSound(int noteNumber) async {
-    try {
-      await player.stop();
-      await player.setSource(AssetSource('note$noteNumber.wav'));
-      await player.resume();
-    } catch (_) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Could not play note $noteNumber')),
-      );
-    }
+    final player = AudioPlayer();
+    player.play(AssetSource('note$noteNumber.wav'));
   }
 
   Widget _buildKey({required Color color, required int noteNumber}) {
@@ -76,10 +53,8 @@ class _Task02State extends State<Task02> {
         child: Column(
           children: List<Widget>.generate(
             _keyColors.length,
-            (int index) => _buildKey(
-              color: _keyColors[index],
-              noteNumber: index + 1,
-            ),
+            (int index) =>
+                _buildKey(color: _keyColors[index], noteNumber: index + 1),
           ),
         ),
       ),
