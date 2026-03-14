@@ -1,17 +1,20 @@
-# labs_work
+# Mobile Application Development Labs
 
-A new Flutter project.
+Short Flutter lab project for practicing widgets, layouts, and simple audio.
 
-## Getting Started
+## Labs in this repo
+- **Lab 6**: `Task01` (gesture detector color card), `Task02` (xylophone with audio notes)
+- **TheoryAssignment_01**: Grid view assignment in `lib/TheoryAssignment_01/gridview.dart`
 
-This project is a starting point for a Flutter application.
+## Assets
+- **Audio**: `assets/note1.wav` – `assets/note7.wav`
+- **Images**: stored under `assets/images/`
+- **GitHub screenshots** (for README/gallery):
+  - `assets/github-images/Screenshot_1773505184.png`
+  - `assets/github-images/Screenshot_1773505193.png`
 
-A few resources to get you started if this is your first Flutter project:
+Run the app with:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter run
+```
