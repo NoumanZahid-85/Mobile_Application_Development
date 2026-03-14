@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'lab6/task_02.dart';
+import 'TheoryAssignment_01/gridview.dart';
 
 void main() {
-  runApp(MaterialApp(debugShowCheckedModeBanner: false, home: Task02()));
+  runApp(MaterialApp(debugShowCheckedModeBanner: false, home: const GridViewScreen()));
 }

@@ -67,6 +67,12 @@ flutter:
     - assets/note5.wav
     - assets/note6.wav
     - assets/note7.wav
+    - assets/images/water.jpeg
+    - assets/images/exercise.jpg
+    - assets/images/book.jpg
+    - assets/images/eating.jpg
+    - assets/images/gardening.jpg
+    - assets/images/sleeping.avif
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

@@ -17,7 +17,8 @@ class _Task02State extends State<Task02> {
 
   Future<void> _playSound(int noteNumber) async {
     final player = AudioPlayer();
-    player.play(AssetSource('note$noteNumber.wav'));
+    await player.play(AssetSource('note$noteNumber.wav'));
+    await player.dispose();
   }
 
   Widget _buildKey({required Color color, required int noteNumber}) {
