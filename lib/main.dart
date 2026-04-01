@@ -1,6 +1,11 @@
 import 'package:flutter/material.dart';
-import 'TheoryAssignment_02/uni_app.dart';
+import 'lab8/event_register_app.dart';
 
 void main() {
-  runApp(MaterialApp(debugShowCheckedModeBanner: false, home: const UniApp()));
+  runApp(
+    MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: const EventRegisterApp(),
+    ),
+  );
 }
