@@ -239,6 +239,7 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
             'Registration successful for ${widget.eventTitle}! ${_nameController.text} ${_studentIdController.text}',
           ),
           backgroundColor: Colors.green,
+          duration: Duration(seconds: 2),
         ),
       );
       _nameController.clear();
@@ -273,7 +274,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
         child: Form(
           key: _formKey,
           child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
                 'Event: ${widget.eventTitle}',
