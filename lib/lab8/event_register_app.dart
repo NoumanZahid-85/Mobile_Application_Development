@@ -9,7 +9,7 @@ class EventRegisterApp extends StatelessWidget {
     return const EventListScreen();
   }
 }
-
+// This is the EventData with four parameters.
 class EventData {
   final String title;
   final String shortDescription;
